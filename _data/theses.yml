@@ -36,17 +36,22 @@ items:
     completion_year: null
     paper_link: ''
     difficulty: Medium
-  - slug: placeholder
-    title: Placeholder Thesis
+  - slug: binary-to-attack-matrix
+    title: Binary To Attack Matrix
     status: completed
-    supervisor: Mario Rossi
-    tutor: Laura Bianchi
-    macroarea: web
-    degree_level: Bachelor's
-    approach: Literature review
-    link: https://unicadrsi-my.sharepoint.com/:t:/g/personal/nicola_deidda_unica_it/IQDEALAaspMIT7KC74Ky5WT0ARREm3Q9aXIU36xThrzuOKw?e=ntrDoo
-    email: contact@email.com
-    abstract: This is a short abstract describing the research question, objectives, and expected contribution of the thesis.
+    supervisor: Prof. Giorgio Giacinto/Prof. Davide Maiorca
+    tutor: Diego Soi
+    macroarea: malware-analysis
+    degree_level: Master's
+    approach: Experimental
+    link: https://tinyurl.com/3ad47z2t
+    email: giorgio.giacinto@unica.it/davide.maiorca@unica.it/diego.soi@unica.it
+    abstract: |-
+      The goal of this thesis is to investigate whether static analysis can be used to automatically identify and explain the tactics and techniques implemented by Android malware according to the MITRE ATT&CK Mobile matrix.
+      Rather than treating ATT&CK mapping as a simple classification problem, the thesis will focus on extracting concrete evidence from the APK, such as sensitive APIs, Android components, permissions, inter-component communication, control-flow paths, and execution triggers.
+      For each detected ATT&CK technique, the analysis should aim to identify not only which technique is implemented, but also where it is implemented in the code and under which execution context it can be triggered. For example, a malware sample may implement Software Discovery by enumerating installed applications after receiving BOOT_COMPLETED, or Abuse Accessibility Features through an AccessibilityService reacting to specific UI events.
+      The thesis can investigate a hybrid approach combining static program analysis with LLM-based semantic reasoning. Static analysis would be responsible for extracting relevant code slices and execution context, while the LLM would reason over this restricted evidence to associate the observed behavior with MITRE ATT&CK Mobile techniques.
+      The resulting system could generate an explainable ATT&CK profile of an Android malware sample, linking each identified technique to concrete code-level evidence and execution paths.
     student: ''
     completion_year: null
     paper_link: ''
