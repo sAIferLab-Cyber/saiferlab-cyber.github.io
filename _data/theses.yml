@@ -38,7 +38,7 @@ items:
     difficulty: Medium
   - slug: binary-to-attack-matrix
     title: Binary To Attack Matrix
-    status: completed
+    status: available
     supervisor: Prof. Giorgio Giacinto/Prof. Davide Maiorca
     tutor: Diego Soi
     macroarea: malware-analysis
