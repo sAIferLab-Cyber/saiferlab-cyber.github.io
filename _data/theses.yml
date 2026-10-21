@@ -17,17 +17,21 @@ items:
     completion_year: null
     paper_link: ''
     difficulty: High
-  - slug: cti-thesis-placeholder
-    title: Placeholder Thesis 2
+  - slug: llm-nop-detection
+    title: On the reliability of LLMs to identify Android NOPs
     status: available
-    supervisor: Supervisore di prova
-    tutor: Tutor di prova
-    macroarea: cti
-    degree_level: Masters's
+    supervisor: Prof. Giorgio Giacinto/Prof. Davide Maiorca
+    tutor: Diego Soi
+    macroarea: malware-analysis
+    degree_level: Master's
     approach: Experimental
-    link: https://unicadrsi-my.sharepoint.com/:t:/g/personal/nicola_deidda_unica_it/IQDEALAaspMIT7KC74Ky5WT0ARREm3Q9aXIU36xThrzuOKw?e=ntrDoo
-    email: contact2@email.com
-    abstract: This is a short abstract describing the research question, objectives, and expected contribution of the thesis.
+    link: https://tinyurl.com/avaht4cn
+    email: giorgio.giacinto@unica.it/davide.maiorca@unica.it/diego.soi@unica.it
+    abstract: |-
+      This thesis investigates whether Large Language Models (LLMs) can reliably identify semantically irrelevant or non-operational code transformations introduced into Android applications for adversarial purposes. Such transformations may include impossible branches, unconditional control-flow diversions, unreachable code, opaque predicates, dummy API calls, redundant computations, and other structures that do not contribute to the actual malicious behavior of the application but may influence static or machine-learning-based malware detectors.
+      The core motivation is that adversarial Android malware attacks can inject suspicious or benign-looking artifacts to manipulate the feature space observed by a detector while preserving the original application behavior. Although previous work has studied the visibility of these NOP-like transformations to malware detectors and human analysts, it remains unclear whether LLMs can reason about their actual semantic relevance.
+      The thesis will build a controlled benchmark composed of different case studies, inspired by existing evaluations of LLM security reasoning. Each case study will contain original and transformed Android code snippets or applications for which the semantic relevance of the injected code is known. Different LLMs will then be evaluated on their ability to identify whether suspicious code is actually executable, behaviorally relevant, or merely introduced to deceive an analysis system.
+      The broader goal is to understand whether LLMs could support malware analysts in filtering adversarial noise and distinguishing genuine malicious behavior from artifacts deliberately inserted to confuse automated classifiers.
     student: ''
     completion_year: null
     paper_link: ''
