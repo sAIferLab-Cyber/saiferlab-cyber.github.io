@@ -1,20 +1,25 @@
 items:
-  - slug: placeholder
-    status: taken
-    title: Placeholder Thesis
-    supervisor: Mario Rossi
-    tutor: Laura Bianchi
-    macroarea: web
-    degree_level: Bachelor's
-    approach: Literature review
-    link: https://unicadrsi-my.sharepoint.com/:t:/g/personal/nicola_deidda_unica_it/IQDEALAaspMIT7KC74Ky5WT0ARREm3Q9aXIU36xThrzuOKw?e=ntrDoo
-    email: contact@email.com
-    abstract: This is a short abstract describing the research question, objectives, and expected contribution of the thesis.
-    difficulty: High
-
-  - slug: cti-thesis-placeholder
+  - slug: LLM-assisten-static-triggering-reconstruction
+    title: From Sensitive APIs to Execution Context through LLM-Assisted Static Trigger Reconstruction for Android Malware
     status: available
+    supervisor: Prof. Giorgio Giacinto/Prof. Davide Maiorca
+    tutor: Diego Soi
+    macroarea: malware-analysis
+    degree_level: Master's
+    approach: Experimental
+    link: https://tinyurl.com/f97xu6f2
+    email: giorgio.giacinto@unica.it/davide.maiorca@unica.it/diego.soi@unica.it
+    abstract: |-
+      Android malware often hides security sensitive operations behind complext chains of callback, lifecycle events, user interactions, and background components. While existing dynamic analysis techniques can identify API invocation, they provide limited information about the application-level events responsible for triggering such behavior.
+      This thesis investigates a backward static analysis apporoach that starts from an API and reconstruct the execution path leading back to the possible triggering events. The analysis aims to identify whether a target operation is initiated by user interaction, application lifecycle events, system broadcasts, background services, or scheduled tasks, while also recovering relevant branch conditions and data dependencies.
+      On top of the statically reconstructed path, the thesis explores the use of Large Language Models as a semantic analysis layer. Rather than relying on the LLM to infer control flow or program reachability, the model receives a structured execution-context slice containing the call path, callback information, Android resources, branch conditions, and data-flow information. The goal is to determine whether an LLM can accurately transform these low-level program-analysis results into a higher-level description of the execution context.
+    student: ''
+    completion_year: null
+    paper_link: ''
+    difficulty: High
+  - slug: cti-thesis-placeholder
     title: Placeholder Thesis 2
+    status: available
     supervisor: Supervisore di prova
     tutor: Tutor di prova
     macroarea: cti
@@ -23,11 +28,13 @@ items:
     link: https://unicadrsi-my.sharepoint.com/:t:/g/personal/nicola_deidda_unica_it/IQDEALAaspMIT7KC74Ky5WT0ARREm3Q9aXIU36xThrzuOKw?e=ntrDoo
     email: contact2@email.com
     abstract: This is a short abstract describing the research question, objectives, and expected contribution of the thesis.
+    student: ''
+    completion_year: null
+    paper_link: ''
     difficulty: Medium
-
   - slug: placeholder
-    status: completed
     title: Placeholder Thesis
+    status: completed
     supervisor: Mario Rossi
     tutor: Laura Bianchi
     macroarea: web
@@ -36,4 +43,7 @@ items:
     link: https://unicadrsi-my.sharepoint.com/:t:/g/personal/nicola_deidda_unica_it/IQDEALAaspMIT7KC74Ky5WT0ARREm3Q9aXIU36xThrzuOKw?e=ntrDoo
     email: contact@email.com
     abstract: This is a short abstract describing the research question, objectives, and expected contribution of the thesis.
+    student: ''
+    completion_year: null
+    paper_link: ''
     difficulty: High
