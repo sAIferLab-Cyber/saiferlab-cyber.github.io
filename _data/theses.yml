@@ -64,7 +64,7 @@ items:
     macroarea: malware-analysis
     degree_level: Master's
     approach: Experimental
-    link: SHAREPOINT_LINK_TO_MARKDOWN_FILE
+    link: https://tinyurl.com/msztaxn6
     email: giorgio.giacinto@unica.it/pierangelo.loi@unica.it
     abstract: |-
       Large Language Models (LLMs) are increasingly used to analyse Android applications and malware, but Android code is frequently obfuscated, and it is still unclear how much obfuscation degrades a model's ability to understand what an application does.
