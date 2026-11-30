@@ -87,3 +87,17 @@ items:
     student: ''
     completion_year: null
     paper_link: ''
+  - slug: slm-precond-compat
+    title: Evaluating the compatibility of Preconditions for a given Attack Step with Small Language Models
+    status: taken
+    supervisor: Davide Maiorca
+    tutor: Nicola Deidda
+    macroarea: cti
+    degree_level: Master's
+    approach: Experimental
+    link: ''
+    email: ''
+    abstract: Given a set of SLM-generated preconditions for a given attack steps, this thesis investigates the capabilities of SLMs of veryfing, given a proper context, their compatibility and relevance
+    student: ''
+    completion_year: null
+    paper_link: https://arxiv.org/abs/2609.07280
