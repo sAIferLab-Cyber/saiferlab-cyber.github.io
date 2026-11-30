@@ -56,3 +56,22 @@ items:
     completion_year: null
     paper_link: ''
     difficulty: High
+  - slug: from-nl-precond-to-queries
+    title: From Natural-Language Preconditions to Database Queries
+    status: taken
+    supervisor: Giorgio Giacinto
+    tutor: Nicola Deidda
+    macroarea: cyber-threat-intelligence
+    degree_level: Bachelor's
+    approach: Experimental
+    link: ''
+    email: ''
+    abstract: |-
+      The advent of automated systems based on Artificial Intelligence (AI) for analyzing heterogeneous data regarding cyber threats raises the issue of the usability of these analysis results by other automated systems. If these results are produced in natural language, they must be translated into a language that can be used by an automated system—for example, a query language.
+      Consider a specific case of threat analysis: determining the preconditions under which an attack—or a step in an attack—can be successfully carried out. For example, if the step involves sending information to an external server, a precondition might be the need for internet connectivity.
+      If we assume we have a structured schema of the network infrastructure and this schema is represented in a database, then the problem becomes translating the precondition into a query that can be processed by the DBMS. If the precondition is not atomic—that is, if it can be broken down into other preconditions—then additional intermediate steps are required.
+
+      Translated with DeepL.com (free version)
+    student: ''
+    completion_year: null
+    paper_link: ''
