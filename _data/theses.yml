@@ -73,3 +73,17 @@ items:
     student: ''
     completion_year: null
     paper_link: ''
+  - slug: python-module-feasibility
+    title: A Python module for a feasibility-oriented metamodel
+    status: taken
+    supervisor: Leonardo Regano
+    tutor: Nicola Deidda
+    macroarea: cti
+    degree_level: Bachelor's
+    approach: Experimental
+    link: ''
+    email: ''
+    abstract: Development of a Python module that implements entities and relationships of a metamodel designed for the feasibility analysis of cyberattacks
+    student: ''
+    completion_year: null
+    paper_link: ''
