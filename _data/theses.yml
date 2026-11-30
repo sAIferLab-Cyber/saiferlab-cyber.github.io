@@ -56,6 +56,24 @@ items:
     completion_year: null
     paper_link: ''
     difficulty: High
+  - slug: llm-obfuscated-code-comprehension
+    title: Quantitative Evaluation of LLM Comprehension of Obfuscated Android Code
+    status: available
+    supervisor: Prof. Giorgio Giacinto
+    tutor: Pierangelo Loi
+    macroarea: malware-analysis
+    degree_level: Master's
+    approach: Experimental
+    link: SHAREPOINT_LINK_TO_MARKDOWN_FILE
+    email: giorgio.giacinto@unica.it/pierangelo.loi@unica.it
+    abstract: |-
+      Large Language Models (LLMs) are increasingly used to analyse Android applications and malware, but Android code is frequently obfuscated, and it is still unclear how much obfuscation degrades a model's ability to understand what an application does.
+      This thesis quantitatively evaluates the impact of obfuscation on LLM code comprehension. Open-source Android applications are interpreted by an LLM before and after obfuscation with Obfuscapk, in independent sessions with no memory of each other. The semantic similarity between the interpretation of the plain code, the interpretation of the obfuscated code, and the Google Play Store description of the app is then measured.
+      The results will show which obfuscation techniques are most harmful to LLM comprehension, how different models compare, and how far LLMs can be trusted when analysing real-world obfuscated code.
+    student: ''
+    completion_year: null
+    paper_link: ''
+    difficulty: Medium
   - slug: from-nl-precond-to-queries
     title: From Natural-Language Preconditions to Database Queries
     status: taken
