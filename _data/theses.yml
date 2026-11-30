@@ -101,3 +101,88 @@ items:
     student: ''
     completion_year: null
     paper_link: https://arxiv.org/abs/2609.07280
+  - slug: android-malware-native
+    title: Detecting Android Malware through Native Code Analysis
+    status: taken
+    supervisor: Giorgio Giacinto
+    tutor: Silvia Sanna and Diego Soi
+    macroarea: malware-analysis
+    degree_level: Master's
+    approach: Experimental
+    link: ''
+    email: ''
+    abstract: Find a correlation between Android Malware Classification and Native Code Vulnerabilities
+    student: ''
+    completion_year: null
+    paper_link: ''
+  - slug: reachability-native-code
+    title: Reaching Vulnerabilities in Android Native Code
+    status: taken
+    supervisor: Giorgio Giacinto
+    tutor: Silvia Sanna and Diego Soi
+    macroarea: malware-analysis
+    degree_level: Bachelor's
+    approach: Experimental
+    link: ''
+    email: ''
+    abstract: Graph-based analysis to detect vulnerabilities in Android Native Code
+    student: ''
+    completion_year: null
+    paper_link: ''
+  - slug: stegabin-dynamic
+    title: Dynamic Analysis on Stegabin
+    status: available
+    supervisor: Giorgio Giacinto
+    tutor: Silvia Sanna 
+    macroarea: malware-analysis
+    degree_level: Master's
+    approach: Experimental
+    link: ''
+    email: ''
+    abstract: Registry analysis and memory dump analysis of stegabin malware
+    student: ''
+    completion_year: null
+    paper_link: ''
+  - slug: messages-telegram
+    title: Forensics Analysis of Temporary and Deleted Content in Instant Messaging Applications
+    status: available
+    supervisor: Giorgio Giacinto/Davide Maiorca
+    tutor: Silvia Sanna 
+    macroarea: forensics
+    degree_level: Master's
+    approach: Experimental
+    link: ''
+    email: ''
+    abstract: Study Digital Forensics methodologies to retrieve or partially retrieve the content of a temporary or deleted message/media (audio, foto, video) in instant messaging applications (telegram, whatsapp, messenger, etc) using Android emulators
+    student: ''
+    completion_year: null
+    paper_link: ''
+  - slug: android-full-detector
+    title: A Complete Pipeline for Stealth Android Malware Detection
+    status: available
+    supervisor: Giorgio Giacinto/Davide Maiorca
+    tutor: Silvia Sanna and Diego Soi
+    macroarea: malware-analysis
+    degree_level: Master's
+    approach: Experimental
+    link: ''
+    email: ''
+    abstract: Provide a complete Android malware analysis pipeline for stealth attacks, obfuscated, anti-analysis and anti-detection samples
+    student: ''
+    completion_year: null
+    paper_link: ''
+  - slug: stegomalware
+    title: Analysis and Detection Techniques to Uncloak Stegomalware
+    status: available
+    supervisor: Giorgio Giacinto/Davide Maiorca
+    tutor: Silvia Sanna 
+    macroarea: malware-analysis
+    degree_level: Master's
+    approach: Experimental
+    link: ''
+    email: ''
+    abstract: In collaboration with the National Research Council and the University of Genoa, study a methodology to analyse and detect malware using steganographic techniques to hide a malicious payload in Windows and bypass traditional detection
+    student: ''
+    completion_year: null
+    paper_link: ''
+
